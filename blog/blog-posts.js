@@ -3,5 +3,6 @@ const blogPosts = [
     "08-2025-technology-labyrinths.html",
     "07-2025-state-of-the-internet.html",
     "06-2025-application-or-bust.html",
-    "06-2025-tiny-llama-1p1B.html"
+    "06-2025-tiny-llama-1p1B.html",
+    "die-bastaards.html"
 ];
