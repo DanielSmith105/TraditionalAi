@@ -197,18 +197,19 @@ with open(js_file, "r", encoding="utf-8") as f:
     if not match:
         raise SystemExit("Could not find the blogPosts array in the JS file.")
 
-    month_and_year = date.today().strftime("%m-%Y")
-    new_entry = f'"{month_and_year} {base_name}.html"'
-    entries = re.findall(r"""["']([^"']+\.html)["']""", match.group(2))
+month_and_year = date.today().strftime("%m-%Y")
+new_entry = f"{month_and_year}-{base_name}.html"
 
-    # Remove existing copies of this filename
-    entries = [entry for entry in entries if entry != f"{base_name}.html"]
+entries = re.findall(r"""["']([^"']+\.html)["']""", match.group(2))
 
-    # Add it once at the beginning
-    entries.insert(0, f{new_entry})
+# Remove existing copies of this filename
+entries = [entry for entry in entries if entry != new_entry]
 
-    # Rebuild the array
-    array_content = ",\n".join(f'    "{entry}"' for entry in entries)
+# Add it once at the beginning
+entries.insert(0, new_entry)
+
+# Rebuild the array
+array_content = ",\n".join(f'    "{entry}"' for entry in entries)
 
     content = (
         match.group(1).rstrip()
