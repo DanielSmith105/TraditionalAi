@@ -1,16 +1,53 @@
 
+             Ethical Ai Reseach
+
+- definitely add some philosophy and ethics expertise
+
 A hot button topic at the moment is whether Ai-driven
 biological research should be given the light of day.
 The real danger to this kind of work would be in
 sharing Ai hallucinations that are either maliciously
 under-researched or just plain wrong, causing undue
 panic in the media and even amongst pro-
-fessionals. You might say
-the advantage of peer-driven research should be to
-catch these sorts of errors but often times tiny 
+fessionals or public intellectuals. You might say
+the advantage of peer-driven research in general should be to
+catch these sorts of errors before they are widely 
+disseminated but often times tiny 
 details are either uncaught or initially deemed ir-
-relevant and when Ai is involved no one feel comfo-
-rtable second-guessing a computer program.
+relevant and when Ai is involved not many feel comfo-
+rtable second-guessing a computer program. Neil 
+Degrasse-Tyson explains that one of his feuds with 
+an LLM well-versed in physics misses the mark on being
+entirely factually correct but nevertheless missing 
+the bigger picture reality of how physics is applied 
+by careful scientists and engineers that are able to
+see the forest from the trees. This is a big deal. An Ai
+can be technically correct, for example as describing Tungsten as
+the element with the highest melting temperature but fails
+to take into account the very real physical phenomenon
+of heat and heat capacity, whereby the human concept of
+'melting' is instead replaced by more technical variables
+such as phase transition - and in some cases 
+elements 
+like Carbon bypass the liquid state altogether. You might
+be tempted to dismiss this all as an inexactitude on words
+and rhetoric but it actually speaks to the very essence
+of the scientific method: hypothesis, testable and
+repeatable results, conclusions, acceptance, publication.
+And this is not meant to hilight the democratic aspect
+of science, though in many important ways it is - no, it
+shines light on how science becomes part of mainstream
+society. And this is where Ai becomes not some tool of
+objective reality but simply another form of testable
+results for all to debate and should be treated as such.
+And so instead of asking questions like "Which element
+has the highest melting point", as though the answer 
+exists as a publication in Encyclopedia Britannica, ask
+questions like "What is Tungsten's specific heat capacity and
+how does it contrast with other elements?" or instead of
+"Which country does the most research with stem cells"
+ask "Describe how stem cell regulations are leading
+or hindering research worldwide?".
 
 I think in this age of more and more research using
 Ai as an enhanced research tool, increased emphasis
@@ -18,25 +55,50 @@ should be placed on clarity and good writing allowing
 more laypeople to voice an opposition. After all, it
 shouldn't just be left to private researchers on whether or
 not experimental protein folding should be taking place
-in one's community or research institution. 
+in one's community or research institution. Alpha fold
+is a great example of science working in tandem with 
+complex computer structures, but the Covid pan-
+demic showed how all the data in the world won't nec-
+essarily help average people understand the very real
+science which affects them. For a time - some people
+were afraid to go outside, misunderstanding the 
+science of aerosols and whether or not an influenza
+virus in general can survive and propagate this way.
 
-In one embodiment, increased sensitivity around the 
+In one embodiment, increased Ai sensitivity around the 
 edges of science does allow better simulations and
 predictability inside chemical formulations which could
 lead to better safety measures and standards. Organ-
 izations around the world would benefit immensely  
-from decreased time experimenting with formulations,
-whipping up new products quicker than you can finish
+from decreased time experimenting with such formulations,
+volunteering new product lines quicker than you can finish
 reading this sentence. In many ways, it isn't a new
 scientific debate - how much private research should
-be shared with the public? Many technologists believe
+be shared with the public? It is reminiscent of a modern
+technological approach which benefitted the D-wave 
+corporation, at the expense of severe academic scru-
+tiny. Without going too deeply into the physics in-
+volved, disgruntled academics publicly refuted any 
+claims by D-wave that pushed the boundaries of science 
+and meanwhile investors were unsure on who to believe
+with such technological marvelry as could be achieved
+on semiconductor circuitry. D-wave did not publish all
+its discoveries, instead using patents selectively to
+protect its business intentions and markets while the
+scientists gently weeped. It spurred lots of ongoing 
+debate around citizen-scientists and how far private
+research labs should be allowed to go with public grant
+money and was very much a product of the times, at the
+time.   
+
+Many technologists believe
 there is no greater role for government than to issue
 grants and scholarships (from tax dollars) to these
 private research institutions. In applying for grant
 money, universities and research centers are essentially
 entering into agreements with the public. And while
-Elon Musk did expose a few embarrassing spends which
-were accountable to no one, the removal of these funds
+Elon Musk, as part of DOGE did expose a few embarrassing spends which
+were accountable to no one in the US, and where the removal of these funds
 formed a significant precedent that must be made 
 between government and research bodies. If in research-
 ing proprietary sciences they wish to keep private for
@@ -52,7 +114,9 @@ cybernetics for decades. Private research towards the
 ends of market utilization should never come at the
 expense of public scrutiny. If the capitalists want
 to hide, they shouldn't gain access to public infra-
-structures, including Ai sciences. 
+structures, including Ai databases and references just
+as many academic journals are inaccesible to the public
+without a subscription.
 
 
 

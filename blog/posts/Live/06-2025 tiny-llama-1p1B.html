@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiny Llama 1.1B</title>
+
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="icon" type="image/png"
+          href="../../../images/icons8-search-in-browser-windows-11-color-96.png">
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div id="header"></div>
+
+<script>
+fetch("../../../header.html")
+.then(response => response.text())
+.then(html => {
+    document.getElementById("header").innerHTML = html;
+});
+</script>
+
+<nav>
+    <a href="../../../index.html">Home</a>
+    <a href="../../../index.html#about">About</a>
+    <a href="../../../index.html#services">Services</a>
+    <a href="../../../index.html#research">Research</a>
+    <a href="../../../index.html#news">News</a>
+    <a href="../../../index.html#events">Events</a>
+    <a href="../../../index.html#partners">Partners</a>
+    <a href="../../../index.html#contact">Contact</a>
+    <a href="../../../index.html#blog" class="button-link active">Blog</a>
+</nav>
+
+<main>
+
+<section id="blog">
+    <a href="../../../blog/blog-index.html">Back to All Posts  <span id="postNumber"></span></a> 
+    
+    <div class="blog-nav">
+        <a id="prevBtn">◀ Previous</a>
+        <a id="nextBtn">Next ▶</a>
+    </div>
+<h2></h2>
+<h2>🔬 Tiny Llama 1.1B</h2>
+
+<p>
+
+In this article I'm going to provide a pretty technical<br>
+review of the Tiny Llama 1.1B LLM using the CLI version <br>
+of the executable together with Python 3.11 on an old <br>
+Celeron machine, to get a feel for how this lightweight <br>
+LLM behaves on an older, resource sensitive Windows ope-<br>
+rating system. Without getting too deep in the nitty-<br>
+gritty of the installation and system requirements I give <br>
+a few performance metrics to set the stage:<br>
+<br>
+0.953125  % CPU     255.3 MB<br>
+12.796875 % CPU     568.3 MB<br>
+15.71875  % CPU     568.8 MB<br>
+<br>
+There's a really handy way to get these CPU numbers from<br>
+any Powershell command prompt: "Get-Process llama-cli | <br>
+Select-Object" Just replace your own executable CLI <br>
+within the prompt.<br>
+<br>
+Some of the runtimes I created with Python ran seconds <br>
+to minutes depending on how intensive were the queries<br>
+(prompts). To take a wholistic view and just a moment of<br>
+appreciation for this community build, using exactly the<br>
+same architecture as Llama and pretrained using data made<br>
+by OpenAi and Hugging Face - it really is amazing that a<br>
+software application can run offline and answer chat ques-<br>
+tions I had about the weather in 1905. Python didn't like <br>
+me explicitly setting the encoding to utf-8 which didn't rec-<br>
+ognize the celcius symbols spit out by the LLM and so I <br>
+spent a considerable amount of time debugging the stubborn<br>
+answers from ChatGPT about ignoring these symbols directly<br>
+with in-code subprocess calls.<br>
+<br>
+Once you get the hang of the responses from the Tiny Llama <br>
+1.1B (as opposed to the 70B parameters of Llama 3.1) you<br>
+start seeing a pretty significant difference in the concis-<br>
+ion and semantic nuance than the much larger LLMs out there<br>
+such as DeepSeek V3 or ChatGPT 4.1. My hunch is that there's<br>
+also much more prevalence of hallucinations with these low-<br>
+er parameter LLMs which are flawless on basic arithmetic and<br>
+for some reason TL 1.1B kept suggesting SAAS architectures <br>
+for all my technical Python questions.<br>
+<br>
+There are also significant differences between the number of<br>
+tokens that can be simulated from input prompts where the<br>
+Tiny Llama 1.1B was trained on a context window of 2048 <br>
+tokens, meaning approximately 1500 words. Great for chat<br>
+interfaces not great for very large coding projects. In <br>
+other words there are very real limitations built-in by<br>
+the reduced context windows of this lightweight LLM that<br>
+naturally prevents you from accidentally cataloging your<br>
+entire registry as errant prompt engineering experiment-<br>
+ations. This was almost enough to satisfy my curiosities<br>
+on whether offline LLMs can access structures in the file<br>
+system that could cause real harm to your OS. It's a <br>
+similar paradigm to the web browser sandbox + firewall<br>
+which prevents websites from accessing sensitive parts of<br>
+your hard disk, though not without some mass hysteria ar-<br>
+ound loaded .gifs and malicious trojans. However, this<br>
+was also the CLI version and may not behave exactly as <br>
+from the open source llama-cli.cpp.<br>
+<br>
+Overall, I would give Tiny Llama 1.1B a B+ in honour of<br>
+its repeatability, ease of installation, modern marvel<br>
+of offline LLMs and its few hallucinations which push<br>
+you to your best, or else the sleep.<br>
+<br>
+Contact us today if you'd like a free consultation on a<br>
+digital Ai strategy for your organization's tech stack!<br><br>
+<h2></h2>
+</p>
+<br>
+    <div class="blog-nav">
+        <a id="bot-prevBtn">◀ Previous</a>
+        <!--<span id="bot-postNumber"></span>-->
+        <a id="bot-nextBtn">Next ▶</a>
+    </div>    
+</section>
+
+<section id="legal">
+
+<h2>⚖ Legal Information</h2>
+
+<p>
+This website is operated by a nonprofit advanced technological
+corporation. All content is provided for informational purposes
+unless otherwise stated.
+</p>
+
+</section>
+
+</main>
+
+<div id="footer"></div>
+
+<script>
+fetch("../../../footer.html")
+.then(response => response.text())
+.then(html => {
+    document.getElementById("footer").innerHTML = html;
+});
+</script> 
+
+<script src="../../blog-posts.js"></script>
+<script src="../../blog-nav.js"></script>        
+
+</body>
+</html>
